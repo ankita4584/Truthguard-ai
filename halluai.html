@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot UI</title>
+    <link rel="stylesheet" href="hallu.css">
+</head>
+
+<body>
+    <!-- Sidebar (overlay, hidden by default) -->
+    <div id="sidebar" class="sidebar">
+        <a href="#" class="close-btn" onclick="toggleSidebar()">×</a>
+        <h2>Menu</h2>
+        <ul>
+            <li><a href="#">Chat History</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">New Chat</a></li>
+        </ul>
+    </div>
+
+    <!-- Chatbot container -->
+    <div class="chat-container">
+        <div class="chat-header">
+            <!-- Hamburger inside header -->
+            <div class="hamburger" onclick="toggleSidebar()">☰</div>
+            <span class="header-title">TruthGuard AI</span>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <div class="message bot">Hello! How can I help you today?</div>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type a message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <!-- Accuracy block -->
+    <div class="accuracy-block" id="accuracyBlock">
+        <div id="accuracyText">Accuracy: 75%</div>
+        <button id="recoveryBtn" style="display:none;">Recovery</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
